@@ -1,0 +1,30 @@
+@keyframes jumpUser {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); } /* mais alto para efeito de jump */
+}
+
+@keyframes pulseShadow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255,87,34,0.8), 0 0 35px rgba(255,152,0,0.6); }
+  50% { box-shadow: 0 0 40px rgba(255,87,34,1), 0 0 60px rgba(255,152,0,0.9); } /* sombra mais intensa */
+}
+
+.emoji-jump-user {
+  animation: jumpUser 1s infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emoji-jump-user > div {
+  background: linear-gradient(135deg, #ff5722, #ff9800); /* gradiente vibrante */
+  border-radius: 50%;
+  width: 90px;   /* maior tamanho */
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;  /* maior emoji */
+  color: #fff;
+  box-shadow: 0 0 20px rgba(255,87,34,0.8), 0 0 35px rgba(255,152,0,0.6);
+  animation: pulseShadow 1s infinite;
+}
